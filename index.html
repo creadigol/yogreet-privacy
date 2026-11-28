@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yogreet Guard privacy policy</title>
+<style>
+ body { font: 16px/1.65 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: #1d2430; background: #fff; margin: 0; }
+ main { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+ h1 { color: #16325c; font-size: 28px; margin: 0 0 4px; } h2 { color: #16325c; font-size: 19px; margin: 28px 0 8px; }
+ .muted { color: #5b6573; } li { margin: 4px 0; }
+</style></head>
+<body><main>
+<h1>Yogreet Guard privacy policy</h1>
+<p class="muted">Effective 28 November 2026. Applies to the Yogreet Guard Chrome extension, version 0.2.0 and later.</p>
+
+<h2>In short</h2>
+<p>Yogreet Guard protects client data on your own computer. Client data you type into an AI chat is replaced with stand-ins before it is sent, and put back in the reply on your computer. Yogreet does not receive, store, sell or share your messages, your client data or the AI's replies.</p>
+
+<h2>What the extension does with data on your computer</h2>
+<ul>
+ <li><b>Message text and AI replies</b> on chatgpt.com, chat.openai.com, claude.ai, gemini.google.com and grok.com are read in your browser to find client data (such as names, NRIC/FIN, passport, phone, address, bank account, company UEN, email, card number and amounts), replace it before sending, and restore it in replies. The extension does not run on any other website.</li>
+ <li><b>Files</b> you upload to these sites (text, Word, PDF) are read in your browser, and a copy with stand-ins is uploaded instead.</li>
+ <li><b>The list of stand-ins</b> needed to restore replies is kept in Chrome's storage, encrypted. By default it lasts until the browser closes. If you switch on "Remember across sessions", it is kept on disk, encrypted with a key protected by your passphrase.</li>
+ <li><b>Settings and an activity log</b> are kept in Chrome's storage on your computer. The log holds counts only (for example "3 names, 1 NRIC protected on ChatGPT at 10:42"), never the values.</li>
+</ul>
+
+<h2>What is sent, and to whom</h2>
+<ul>
+ <li><b>To the AI site you are using:</b> your message, with the client data you chose to protect replaced by stand-ins. This is the message you send yourself; the AI provider's own privacy policy applies to it.</li>
+ <li><b>To Yogreet:</b> nothing. The extension has no analytics, no tracking and no connection to any Yogreet server.</li>
+ <li><b>To your firm, only if you connect to it:</b> if you enter your firm's panel address and enrollment code under "Connect to your firm" (or your firm's IT sets this up), the extension sends to that panel, which your firm runs: your name, work email and a device label you enter; and for each check: the time, the AI site, what happened (protected, sent without protection, cancelled, nothing to protect, restore warning, blocked), whether it was a message or a file, how many items of each type were replaced, and the extension version. It never sends message text, client data, stand-ins, file names or AI replies. Your firm is responsible for how it handles this information.</li>
+</ul>
+
+<h2>Policies set by your firm</h2>
+<p>If your organisation manages Chrome (for example through Google Admin or Microsoft Intune), it can set Yogreet Guard's settings, such as always protecting certain types of data. These settings are read from Chrome on your computer.</p>
+
+<h2>Removing your data</h2>
+<p>Use the clear buttons in the side panel, or remove the extension: Chrome then deletes everything the extension stored. To stop sending counts to your firm, click "Disconnect" in the side panel; for information already sent, contact your firm.</p>
+
+<h2>Limited use</h2>
+<p>The use of information received through Chrome extension APIs follows the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is used only to provide Yogreet Guard's single purpose, protecting client data in AI chats, and is not sold, used for advertising, or used to determine creditworthiness.</p>
+
+<h2>Children</h2>
+<p>Yogreet Guard is a business tool and is not directed at children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or Yogreet Guard: <a href="mailto:yogreetglobal@gmail.com">yogreetglobal@gmail.com</a></p>
+</main></body></html>
